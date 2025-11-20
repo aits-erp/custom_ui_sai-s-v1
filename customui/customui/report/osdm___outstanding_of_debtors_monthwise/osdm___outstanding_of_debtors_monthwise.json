@@ -1,0 +1,30 @@
+{
+  "report_type": "Script Report",
+  "name": "OSDM - Outstanding Of Debtors Monthwise",
+  "ref_doctype": "Sales Invoice",
+  "is_standard": "Yes",
+  "module": "customui",
+  "script": "reportupdates.reports.report.osdm_outstanding_of_debtors_monthwise.osdm_outstanding_of_debtors_monthwise",
+  "filters": [
+    {
+      "fieldname": "month",
+      "label": "Month",
+      "fieldtype": "Select",
+      "options": "January\nFebruary\nMarch\nApril\nMay\nJune\nJuly\nAugust\nSeptember\nOctober\nNovember\nDecember",
+      "default": "November"
+    },
+    {
+      "fieldname": "year",
+      "label": "Year",
+      "fieldtype": "Int",
+      "default": 2025
+    },
+    {
+      "fieldname": "sort_by",
+      "label": "Sort By",
+      "fieldtype": "Select",
+      "options": "\nAmount\nCustomer",
+      "default": "Amount"
+    }
+  ]
+}

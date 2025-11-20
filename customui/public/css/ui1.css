@@ -1,0 +1,131 @@
+/* ------------------------------------------------------
+   MODERN GLASS NAVBAR
+------------------------------------------------------- */
+
+.navbar {
+    background: rgba(255, 90, 90, 0.35) !important; /* soft red/rose */
+    backdrop-filter: blur(12px) !important;
+    -webkit-backdrop-filter: blur(12px) !important;
+    border-bottom: 1px solid rgba(255, 160, 175, 0.25) !important;
+}
+
+.navbar .navbar-brand,
+.navbar .nav-link,
+.navbar .dropdown-toggle {
+    color: #ffffff !important;
+    font-weight: 600;
+    text-shadow: 0 1px 3px rgba(0,0,0,0.25);
+}
+
+.navbar .nav-link:hover {
+    color: #ffeaf0 !important;
+    transform: translateY(-1px);
+    transition: 0.2s ease;
+}
+
+
+/* ------------------------------------------------------
+   MODERN GRADIENT SIDEBAR (ROSE → RED)
+------------------------------------------------------- */
+
+.layout-side-section { 
+    background: linear-gradient(180deg, #ffe2ea, #ffccd5, #ffb3c1, #ff8fa3) !important;
+    border-right: none !important;
+    padding-top: 15px !important;
+}
+
+
+/* ------------------------------------------------------
+   SIDEBAR ITEMS (rounded, card-like)
+------------------------------------------------------- */
+
+.sidebar-item {
+    margin: 4px 10px !important;
+}
+
+.sidebar-item a {
+    padding: 10px 14px !important;
+    border-radius: 12px !important;
+    background: rgba(255, 255, 255, 0.35);
+    backdrop-filter: blur(8px);
+    color: #b3002d !important;
+    font-weight: 500;
+    transition: 0.25s ease;
+    display: block;
+}
+
+.sidebar-item a:hover {
+    background: rgba(255, 80, 120, 0.45);
+    color: white !important;
+    transform: translateX(4px) scale(1.03);
+    box-shadow: 0 4px 10px rgba(255, 60, 80, 0.35);
+}
+
+
+/* ------------------------------------------------------
+   ACTIVE (SELECTED) SIDEBAR ITEM
+------------------------------------------------------- */
+
+.sidebar-item.selected > a {
+    background: linear-gradient(90deg, #ff275b, #ff7096) !important;
+    color: white !important;
+    font-weight: 600;
+    box-shadow: 0 4px 12px rgba(255, 55, 100, 0.4);
+    transform: translateX(4px);
+}
+
+
+/* ------------------------------------------------------
+   SEARCH BAR – MODERN ROUNDED
+------------------------------------------------------- */
+
+.navbar input.form-control {
+    border-radius: 30px !important;
+    background: rgba(255, 240, 245, 0.7) !important;
+    border: 1px solid rgba(255, 150, 170, 0.5) !important;
+    padding-left: 15px;
+}
+
+.navbar input.form-control:focus {
+    box-shadow: 0 0 0 3px rgba(255, 100, 135, 0.35) !important;
+}
+
+
+/* ------------------------------------------------------
+   PAGE BACKGROUND (soft rose)
+------------------------------------------------------- */
+
+.page-container {
+    background: #fff6f8 !important;
+}
+
+
+/* ------------------------------------------------------
+   CARDS (more modern, elevated)
+------------------------------------------------------- */
+
+.card, .frappe-card, .widget {
+    border-radius: 14px !important;
+    border: none !important;
+    box-shadow: 0 4px 12px rgba(255, 110, 130, 0.15) !important;
+    background: white !important;
+}
+
+
+/* ------------------------------------------------------
+   SCROLLBAR STYLING
+------------------------------------------------------- */
+
+::-webkit-scrollbar {
+    width: 6px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #ff6b8a;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #ffe6ee;
+}
+

@@ -1,0 +1,29 @@
+{
+  "report_type": "Script Report",
+  "name": "Most Selling Item - Report",
+  "ref_doctype": "",
+  "is_standard": "Yes",
+  "module": "customui",
+  "script": "reportupdates.reports.report.most_selling_item_report.most_selling_item_report",
+  "filters": [
+    {
+      "fieldname": "limit",
+      "label": "Limit",
+      "fieldtype": "Int",
+      "default": 50
+    },
+    {
+      "fieldname": "item_group",
+      "label": "Item Group",
+      "fieldtype": "Link",
+      "options": "Item Group"
+    },
+    {
+      "fieldname": "sort_by",
+      "label": "Sort By",
+      "fieldtype": "Select",
+      "options": "\nQuantity\nAmount",
+      "default": "Quantity"
+    }
+  ]
+}

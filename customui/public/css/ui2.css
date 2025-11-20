@@ -1,0 +1,125 @@
+/* ------------------------------------------------------
+   NAVBAR – Modern Dark + Neon Accent
+------------------------------------------------------- */
+
+.navbar {
+    background: linear-gradient(90deg, #1f1b2e, #2a2340, #1c1a27) !important;
+    border-bottom: 1px solid rgba(120, 140, 255, 0.25) !important;
+    color: #e5eaff !important;
+}
+
+.navbar .navbar-brand,
+.navbar .nav-link,
+.navbar .dropdown-toggle {
+    color: #e5eaff !important;
+    font-weight: 600;
+}
+
+.navbar .nav-link:hover {
+    color: #7acbff !important;
+    transition: 0.2s ease;
+}
+
+
+/* ------------------------------------------------------
+   SIDEBAR – Premium Gradient (Purple → Midnight)
+------------------------------------------------------- */
+
+.layout-side-section { 
+    background: linear-gradient(180deg, #262339, #1b1829, #171522) !important;
+    border-right: none !important;
+}
+
+.sidebar-item {
+    margin: 5px 10px !important;
+}
+
+.sidebar-item a {
+    padding: 10px 14px !important;
+    border-radius: 10px !important;
+
+    /* glass effect */
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(8px);
+
+    color: #ddd9ff !important;
+    font-weight: 500;
+    transition: 0.25s ease;
+}
+
+.sidebar-item a:hover {
+    background: rgba(90, 180, 255, 0.15);
+    color: #7acbff !important;
+    transform: translateX(6px);
+    box-shadow: 0 4px 10px rgba(70, 150, 255, 0.25);
+}
+
+
+/* ------------------------------------------------------
+   ACTIVE ITEM – Cyan Glow Effect
+------------------------------------------------------- */
+
+.sidebar-item.selected > a {
+    background: linear-gradient(90deg, #4f6fff, #32b4ff) !important;
+    color: white !important;
+    font-weight: 600;
+    box-shadow: 0 0 12px rgba(70, 150, 255, 0.6);
+    transform: translateX(6px);
+}
+
+
+/* ------------------------------------------------------
+   PAGE BACKGROUND – Smooth Dark
+------------------------------------------------------- */
+
+.page-container {
+    background: #f5f7ff !important;
+}
+
+
+/* ------------------------------------------------------
+   CARDS – Modern Shadow & Soft Glow
+------------------------------------------------------- */
+
+.card, .frappe-card, .widget {
+    border-radius: 14px !important;
+    border: none !important;
+    background: white !important;
+
+    box-shadow: 0 4px 18px rgba(50, 70, 150, 0.12) !important;
+}
+
+
+/* ------------------------------------------------------
+   SEARCH BAR – Blue Glow Border
+------------------------------------------------------- */
+
+.navbar input.form-control {
+    border-radius: 25px !important;
+    background: rgba(255,255,255,0.12) !important;
+    border: 1px solid rgba(120,140,255,0.3) !important;
+    color: #e5eaff !important;
+}
+
+.navbar input.form-control:focus {
+    box-shadow: 0 0 0 3px rgba(100,130,255,0.35) !important;
+    border-color: #7acbff !important;
+}
+
+
+/* ------------------------------------------------------
+   SCROLLBAR – Neon Blue
+------------------------------------------------------- */
+
+::-webkit-scrollbar {
+    width: 6px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #4faaff;
+    border-radius: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #1a1825;
+}

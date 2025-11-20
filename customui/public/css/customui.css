@@ -1,0 +1,35 @@
+#welcome-page {
+    text-align: center;
+    padding-top: 40px;
+    background: #f5f7fb;
+}
+
+#welcome-page .title {
+    font-size: 32px;
+    font-weight: bold;
+}
+
+#welcome-page .subtitle {
+    color: #666;
+    margin-bottom: 20px;
+}
+
+#welcome-page .icon-grid {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+#welcome-page .icon-card {
+    width: 130px;
+    height: 130px;
+    background: #fff;
+    padding: 15px;
+    border-radius: 16px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    transition: .25s ease;
+}
+
+#welcome-page .icon-card:hover {
+    transform: translateY(-5px);
+}
